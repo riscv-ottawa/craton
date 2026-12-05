@@ -98,6 +98,7 @@ A change to the core or to its verification environment belongs in the forks, no
 ## Style
 
 RTL follows the [lowRISC Verilog style guide](https://github.com/lowRISC/style-guides/blob/master/VerilogCodingStyle.md).
+See the book’s [SystemVerilog RTL style](docs/src/project/rtl-style.md) page for the conventions and an example.
 
 For writing documentation, code comments, commit messages, pull requests, and reviews: write plainly and directly, state facts, and give justification where needed.
 Drafting with an AI tool is fine, but the result is still fully yours, so read every line and rewrite what you would not have otherwise written.
